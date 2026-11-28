@@ -47,6 +47,9 @@ ggplot(baltimore_by_month, aes(x = month, y = homicides)) +
   geom_col(aes(fill = season)) +
   geom_smooth(se = FALSE,
             span =0.15) +
+  geom_vline(xintercept = ymd("2015-04-12"),
+           color = "red",
+           linetype = "dashed") 
   labs(title = "Homicides in Baltimore, MD",
        x = "Date",
        y = "Monthly homicides")
