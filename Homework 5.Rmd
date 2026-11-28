@@ -27,3 +27,15 @@ baltimore_homicides <- read.csv("homicide-data.csv") |>
   filter(city_name == "Baltimore, MD")
 ```
 
+## Lubridate date column and grouped by month
+
+```{r}
+baltimore_grouped <- baltimore_homicides |> 
+  mutate(date = ymd(reported_date),
+         month = floor_date(date, "month")) |>
+  group_by(month)
+
+```
+
+
+
