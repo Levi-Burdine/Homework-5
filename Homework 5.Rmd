@@ -1,0 +1,23 @@
+---
+title: "Homework 5"
+author: "Levi Burdine"
+date: "2026-11-30"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE,
+                      warning = FALSE,
+                      message = FALSE, 
+                      error = FALSE)
+
+library(knitr)
+library(tidyverse)
+library(ggthemes)
+library(ggtext)
+library(stringr)
+library(broom)
+```
+
+
+
