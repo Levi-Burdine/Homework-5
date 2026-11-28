@@ -19,5 +19,11 @@ library(stringr)
 library(broom)
 ```
 
+## Reading in data/isolating Baltimore
 
+```{r}
+baltimore_homicides <- read.csv("homicide-data.csv") |>
+  mutate(city_name = paste(city, state, sep = ", ")) |> 
+  filter(city_name == "Baltimore, MD")
+```
 
