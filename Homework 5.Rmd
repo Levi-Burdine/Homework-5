@@ -34,7 +34,9 @@ baltimore_by_month <- baltimore_homicides |>
   mutate(date = ymd(reported_date),
          month = floor_date(date, "month")) |>
   group_by(month) |> 
-  summarize(homicides = n())
+  summarize(homicides = n()) |> 
+  mutate(season = if_else(month(month) %in% c(11, 12, 1:4),
+                        "Winter", "Summer"))
 
 ```
 
