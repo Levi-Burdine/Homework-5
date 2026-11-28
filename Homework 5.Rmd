@@ -38,5 +38,13 @@ baltimore_by_month <- baltimore_homicides |>
 
 ```
 
+## Creating plot
 
+```{r}
+ggplot(baltimore_by_month, aes(x = month, y = homicides)) +
+  geom_col() +
+  labs(title = "Homicides in Baltimore, MD",
+       x = "Date",
+       y = "Monthly homicides")
+```
 
