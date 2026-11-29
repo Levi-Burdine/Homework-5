@@ -45,7 +45,7 @@ baltimore_by_month <- baltimore_homicides |>
 ```{r, fig.width=10, fig.height=3}
 ggplot(baltimore_by_month, aes(x = month, y = homicides)) +
   geom_col(aes(fill = season)) +
-   scale_fill_manual(values = c("grey",
+   scale_fill_manual(values = c("lightgrey",
                                 "lightblue")) +
   geom_smooth(se = FALSE,
             span =0.15) +
@@ -62,6 +62,8 @@ ggplot(baltimore_by_month, aes(x = month, y = homicides)) +
        x = "Date",
        y = "Monthly homicides",
        fill= NULL) +
-   theme(legend.position = "bottom")
+  theme_dark() +
+  theme(legend.position = "bottom")
+  
 ```
 
