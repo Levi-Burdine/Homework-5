@@ -11,12 +11,10 @@ knitr::opts_chunk$set(echo = TRUE,
                       message = FALSE, 
                       error = FALSE)
 
-library(knitr)
 library(tidyverse)
 library(ggthemes)
 library(ggtext)
-library(stringr)
-library(broom)
+library(lubridate)
 ```
 
 ## Reading in data/isolating Baltimore
@@ -67,4 +65,3 @@ ggplot(baltimore_by_month, aes(x = month, y = homicides)) +
   theme(legend.position = "bottom")
   
 ```
-
