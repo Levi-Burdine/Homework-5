@@ -55,8 +55,9 @@ ggplot(baltimore_by_month, aes(x = month, y = homicides)) +
            linewidth = 1) +
   geom_text(aes(x = ymd("2015-04-12"),
                 y = 40,
-                label = "Arrest of
-                Freddie Gray")) +
+                label = "Arrest of 
+                Freddie Gray",
+                hjust = 1)) +
   labs(title = "Homicides in Baltimore, MD",
        x = "Date",
        y = "Monthly homicides",
