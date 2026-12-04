@@ -20,7 +20,7 @@ library(lubridate)
 ## Reading in data/isolating Baltimore
 
 ```{r}
-read.csv("../data/homicide-data.csv") |>
+baltimore_homicides <- read.csv("data/homicide-data.csv") |>
   mutate(city_name = paste(city, state, sep = ", ")) |> 
   filter(city_name == "Baltimore, MD")
 ```
@@ -63,7 +63,7 @@ ggplot(baltimore_by_month, aes(x = month, y = homicides)) +
        fill= NULL) +
   theme_dark() +
   theme(legend.position = "bottom")
-ggsave("../figures/baltimore_homicides.png",
+ggsave("figures/baltimore_homicides.png",
        width = 10,
        height = 3)
   
